@@ -1,0 +1,13 @@
+node_modules/
+.env
+.DS_Store
+*.log
+coverage/
+dist/
+build/
+.vscode/
+.idea/
+client/node_modules/
+client/build/
+*.swp
+*.swo
